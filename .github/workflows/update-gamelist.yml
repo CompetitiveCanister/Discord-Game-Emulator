@@ -1,0 +1,47 @@
+name: Update Games JSON
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-games-json-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update-games-json:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Download source JSON, reformat, and sort
+        env:
+          SOURCE_JSON_URL: "https://discord.com/api/v10/applications/detectable"
+          TARGET_JSON_PATH: "gamelist.json"
+        run: |
+          curl -fsSL "$SOURCE_JSON_URL" -o detectable.json
+          python3 scripts/reformatandsort.py detectable.json "$TARGET_JSON_PATH"
+
+      - name: Commit and push if changed
+        env:
+          TARGET_JSON_PATH: "gamelist.json"
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$TARGET_JSON_PATH"
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update formatted games JSON"
+            git push
+          else
+            echo "No changes to $TARGET_JSON_PATH; skipping commit."
+          fi
