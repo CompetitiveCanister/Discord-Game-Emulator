@@ -803,7 +803,7 @@
     "names": [
       "Abyss"
     ],
-    "exe": "win64\\abyss-win64-shipping.exe"
+    "exe": "abyssonline\\abyss.exe"
   },
   {
     "names": [
@@ -1201,7 +1201,7 @@
     "names": [
       "Age of Empires II: Definitive Edition"
     ],
-    "exe": "aoe2de\\aoe2de_s.exe"
+    "exe": "age of empires ii definitive edition\\aoe2de_s.exe"
   },
   {
     "names": [
@@ -1209,14 +1209,14 @@
       "Age of Empires II",
       "Age of Empires II: The Conquerors"
     ],
-    "exe": "aok hd.exe"
+    "exe": "age2_x1.exe"
   },
   {
     "names": [
       "Age of Empires III: Complete Collection",
       "Age of Empires III"
     ],
-    "exe": "age3y.exe"
+    "exe": "age3.exe"
   },
   {
     "names": [
@@ -1241,13 +1241,13 @@
     "names": [
       "Age of Empires: Definitive Edition"
     ],
-    "exe": "aoede_s.exe"
+    "exe": "aoede\\aoede_s.exe"
   },
   {
     "names": [
       "Age of Empires: Definitive Edition"
     ],
-    "exe": "aoede_s.exe"
+    "exe": "age of empires - definitive edition\\aoede_s.exe"
   },
   {
     "names": [
@@ -1692,7 +1692,7 @@
       "Aliens vs. Predator",
       "Alien Vs Predator"
     ],
-    "exe": "avp_dx11.exe"
+    "exe": "avp3.exe"
   },
   {
     "names": [
@@ -2014,7 +2014,7 @@
   },
   {
     "names": [
-      "Among the Sleep Demo"
+      "among the SLEEP"
     ],
     "exe": "among the sleep demo\\among the sleep demo.exe"
   },
@@ -2028,7 +2028,7 @@
     "names": [
       "Among Us"
     ],
-    "exe": "among us - tou\\among us.exe"
+    "exe": "among us - copy\\among us.exe"
   },
   {
     "names": [
@@ -2076,7 +2076,7 @@
     "names": [
       "Anarchy Online"
     ],
-    "exe": "anarchyonline.exe"
+    "exe": "anarchy.exe"
   },
   {
     "names": [
@@ -2267,6 +2267,12 @@
   },
   {
     "names": [
+      "Anime Girls"
+    ],
+    "exe": "gacha girls united\\gacha girls unite.exe"
+  },
+  {
+    "names": [
       "Anime Standing"
     ],
     "exe": "anime standing\\anime standing.exe"
@@ -2328,7 +2334,7 @@
   },
   {
     "names": [
-      "ANNO: Mutationem"
+      "Anno: Mutationem"
     ],
     "exe": "annomutationem\\anno.exe"
   },
@@ -2499,7 +2505,7 @@
     "names": [
       "APB Reloaded"
     ],
-    "exe": "apblauncher.exe"
+    "exe": "apb.exe"
   },
   {
     "names": [
@@ -2529,7 +2535,7 @@
     "names": [
       "Apex Legends"
     ],
-    "exe": "r5apex_dx12.exe"
+    "exe": "apex legends\\r5apex.exe"
   },
   {
     "names": [
@@ -2854,7 +2860,7 @@
     "names": [
       "ARK: Survival Evolved"
     ],
-    "exe": "win64\\shootergameserver.exe"
+    "exe": "shootergame.exe"
   },
   {
     "names": [
@@ -2884,7 +2890,7 @@
     "names": [
       "ArmA 2: Operation Arrowhead"
     ],
-    "exe": "pmc\\datacachepreprocessor.exe"
+    "exe": "arma 2 operation arrowhead\\arma2oa.exe"
   },
   {
     "names": [
@@ -2896,7 +2902,7 @@
     "names": [
       "Arma Reforger"
     ],
-    "exe": "arma reforger\\armareforgersteam.exe"
+    "exe": "arma reforger experimental\\armareforger_be.exe"
   },
   {
     "names": [
@@ -3003,7 +3009,7 @@
     "names": [
       "Artifact Seeker: Resurrection"
     ],
-    "exe": "artifact seekerprologue\\artifactseeker.exe"
+    "exe": "artifact seeker resurrection\\artifactseeker.exe"
   },
   {
     "names": [
@@ -3039,7 +3045,7 @@
     "names": [
       "Ascension: Deckbuilding Game"
     ],
-    "exe": "ascensiongame.exe"
+    "exe": "ascension.exe"
   },
   {
     "names": [
@@ -3167,7 +3173,7 @@
       "Assassin's Creed IV Black Flag",
       "Assassin's Creed IV: Black Flag"
     ],
-    "exe": "ac4bfsp.exe"
+    "exe": "ac4bfmp.exe"
   },
   {
     "names": [
@@ -3268,7 +3274,7 @@
     "names": [
       "Assetto Corsa"
     ],
-    "exe": "assettocorsa\\jsgme.exe"
+    "exe": "assettocorsa.exe"
   },
   {
     "names": [
@@ -3576,7 +3582,7 @@
     "names": [
       "Aura Kingdom"
     ],
-    "exe": "aura kingdom\\launcher.exe"
+    "exe": "aura kingdom\\_launcher.exe"
   },
   {
     "names": [
@@ -4603,7 +4609,7 @@
       "Battlefield: Bad Company 2",
       "Battlefield: Bad Company™ 2"
     ],
-    "exe": "punkbuster\\pbsvc_bc2.exe"
+    "exe": "bfbc2game.exe"
   },
   {
     "names": [
@@ -4730,7 +4736,7 @@
     "names": [
       "BeamNG.drive"
     ],
-    "exe": "beamng.drive.x64.exe"
+    "exe": "beamng.drive.exe"
   },
   {
     "names": [
@@ -5343,7 +5349,7 @@
     "names": [
       "Bits & Bops"
     ],
-    "exe": "bits & bops\\bits & bops.exe"
+    "exe": "bits & bops demo\\bits & bops.exe"
   },
   {
     "names": [
@@ -5795,7 +5801,7 @@
     "names": [
       "Block Sport"
     ],
-    "exe": "heroblocks.exe"
+    "exe": "blocksport.exe"
   },
   {
     "names": [
@@ -5910,7 +5916,7 @@
       "Blood Strike",
       "BloodStrike"
     ],
-    "exe": "win64\\bloodstrike.exe"
+    "exe": "microclient64\\liuseloader.exe"
   },
   {
     "names": [
@@ -5982,7 +5988,7 @@
     "names": [
       "Bloodstained: Ritual of the Night"
     ],
-    "exe": "win64\\bloodstainedrotn-win64-shipping.exe"
+    "exe": "bloodstainedrotn-win64-shipping.exe"
   },
   {
     "names": [
@@ -6042,7 +6048,7 @@
     "names": [
       "Bloons Adventure Time TD"
     ],
-    "exe": "btdadventuretime.exe"
+    "exe": "bloons adventure time td\\btdadventuretime.exe"
   },
   {
     "names": [
@@ -6072,7 +6078,7 @@
     "names": [
       "Bloons TD Battles"
     ],
-    "exe": "bloons td battles\\battles-win.exe"
+    "exe": "battles-win.exe"
   },
   {
     "names": [
@@ -6102,7 +6108,7 @@
     "names": [
       "Blue Protocol: Star Resonance"
     ],
-    "exe": "bpsr\\bpsr_steam.exe"
+    "exe": "blue protocol star resonance\\blue protocol star resonance.exe"
   },
   {
     "names": [
@@ -6342,7 +6348,7 @@
     "names": [
       "Borderlands"
     ],
-    "exe": "borderlands\\borderlands.exe"
+    "exe": "binaries\\borderlands.exe"
   },
   {
     "names": [
@@ -6367,7 +6373,7 @@
     "names": [
       "Borderlands 4"
     ],
-    "exe": "win64\\borderlands4.exe"
+    "exe": "oakgame\\binaries\\win64\\borderlands4.exe"
   },
   {
     "names": [
@@ -7214,6 +7220,7 @@
   },
   {
     "names": [
+      "Business Tour",
       "Business Tour - Online Multiplayer Board Game"
     ],
     "exe": "business tour\\businesstour.exe"
@@ -7411,7 +7418,7 @@
     "names": [
       "Call of Duty: Black Ops 7"
     ],
-    "exe": "sp25-cod.exe"
+    "exe": "cod25-cod.exe"
   },
   {
     "names": [
@@ -7424,7 +7431,7 @@
       "Call of Duty: Black Ops II",
       "Call of Duty: Black Ops II - Multiplayer"
     ],
-    "exe": "t6sp.exe"
+    "exe": "call of duty black ops ii\\t6mp.exe"
   },
   {
     "names": [
@@ -7437,13 +7444,13 @@
       "Call of Duty: Ghosts",
       "Call of Duty: Ghosts - Multiplayer"
     ],
-    "exe": "call of duty ghosts\\iw6sp64_ship.exe"
+    "exe": "call of duty ghosts\\iw6mp64_ship.exe"
   },
   {
     "names": [
       "Call of Duty: Infinite Warfare"
     ],
-    "exe": "iw7_ship.exe"
+    "exe": "call of duty - infinite warfare\\iw7_ship.exe"
   },
   {
     "names": [
@@ -7456,7 +7463,7 @@
     "names": [
       "Call of Duty: Modern Warfare 2"
     ],
-    "exe": "iw4sp.exe"
+    "exe": "iw4mp.exe"
   },
   {
     "names": [
@@ -7468,26 +7475,26 @@
     "names": [
       "Call of Duty: Modern Warfare 3"
     ],
-    "exe": "iw5sp.exe"
+    "exe": "iw5mp.exe"
   },
   {
     "names": [
       "Call of Duty: Modern Warfare 4"
     ],
-    "exe": "sp26-cod.exe"
+    "exe": "cod26-cod.exe"
   },
   {
     "names": [
       "Call of Duty: Modern Warfare II",
       "Call of Duty®: Modern Warfare® II"
     ],
-    "exe": "call of duty hq\\cod22\\cod22-cod.exe"
+    "exe": "_retail_\\cod22\\cod22-cod.exe"
   },
   {
     "names": [
       "Call of Duty: Modern Warfare III"
     ],
-    "exe": "cod23\\cod23-cod.exe"
+    "exe": "call of duty modern warfare iii\\cod23-cod.exe"
   },
   {
     "names": [
@@ -7511,14 +7518,14 @@
     "names": [
       "Call of Duty: World at War"
     ],
-    "exe": "installers\\pbsvc.exe"
+    "exe": "codwaw.exe"
   },
   {
     "names": [
       "Call of Duty: WWII",
       "Call of Duty: WWII - Multiplayer"
     ],
-    "exe": "call of duty wwii\\s2_sp64_ship.exe"
+    "exe": "call of duty wwii\\s2_mp64_ship.exe"
   },
   {
     "names": [
@@ -10221,7 +10228,7 @@
     "names": [
       "Control"
     ],
-    "exe": "control_dx11.exe"
+    "exe": "control\\control_dx11.exe"
   },
   {
     "names": [
@@ -10246,7 +10253,7 @@
     "names": [
       "Cook, Serve, Delicious!"
     ],
-    "exe": "csdsteambuild.exe"
+    "exe": "csdgogbuild.exe"
   },
   {
     "names": [
@@ -10912,7 +10919,7 @@
     "names": [
       "CrossCode"
     ],
-    "exe": "crosscode\\crosscode.exe"
+    "exe": "crosscode-beta.exe"
   },
   {
     "names": [
@@ -11143,7 +11150,7 @@
     "names": [
       "Crysis"
     ],
-    "exe": "crysis64.exe"
+    "exe": "crysis.exe"
   },
   {
     "names": [
@@ -11432,7 +11439,7 @@
     "names": [
       "Cyberpunk 2077"
     ],
-    "exe": "x64\\cyberpunk2077.exe"
+    "exe": "cyberpunk2077.exe"
   },
   {
     "names": [
@@ -11590,7 +11597,7 @@
     "names": [
       "Danmaku Amanojaku: Impossible Spell Card"
     ],
-    "exe": "th143e.exe"
+    "exe": "th143.exe"
   },
   {
     "names": [
@@ -11720,7 +11727,7 @@
       "DARK SOULS™: REMASTERED",
       "Dark Souls"
     ],
-    "exe": "dark souls remastered\\enemyrandomizer.exe"
+    "exe": "dark souls remastered\\darksoulsitemrandomizer.exe"
   },
   {
     "names": [
@@ -11746,7 +11753,7 @@
       "Darkest Dungeon®",
       "DarkestDungeon"
     ],
-    "exe": "darkest.exe"
+    "exe": "_windows\\darkest.exe"
   },
   {
     "names": [
@@ -11791,7 +11798,7 @@
       "Darksiders: Warmastered Edition",
       "Darksiders"
     ],
-    "exe": "darksiderspc.exe"
+    "exe": "darksiders1.exe"
   },
   {
     "names": [
@@ -11899,7 +11906,7 @@
   },
   {
     "names": [
-      "DAVIGO"
+      "Davigo"
     ],
     "exe": "davigo\\davigo.exe"
   },
@@ -11956,7 +11963,7 @@
     "names": [
       "Day of Infamy"
     ],
-    "exe": "dayofinfamy_be.exe"
+    "exe": "dayofinfamy.exe"
   },
   {
     "names": [
@@ -12043,7 +12050,7 @@
     "names": [
       "Dead by Daylight"
     ],
-    "exe": "deadbydaylight-egs-shipping.exe"
+    "exe": "dead by daylight\\deadbydaylight.exe"
   },
   {
     "names": [
@@ -12129,7 +12136,7 @@
       "Dead Island: Riptide - Definitive Edition",
       "Dead Island Riptide"
     ],
-    "exe": "deadislandriptidegame.exe"
+    "exe": "deadislandgame_x86_rwdi.exe"
   },
   {
     "names": [
@@ -12454,7 +12461,7 @@
     "names": [
       "Deathgarden: BLOODHARVEST"
     ],
-    "exe": "win64\\theexit_be.exe"
+    "exe": "theexit-win64-shipping.exe"
   },
   {
     "names": [
@@ -12698,7 +12705,7 @@
     "names": [
       "Defiance"
     ],
-    "exe": "defiance\\glyphclientapp.exe"
+    "exe": "defiance.exe"
   },
   {
     "names": [
@@ -12771,7 +12778,7 @@
       "Delta Force",
       "Delta Force Demo"
     ],
-    "exe": "launcher\\df_launcher.exe"
+    "exe": "deltaforceclient.exe"
   },
   {
     "names": [
@@ -12971,16 +12978,16 @@
   },
   {
     "names": [
-      "Descent: Road to Legend"
-    ],
-    "exe": "descent road to legend\\road to legend.exe"
-  },
-  {
-    "names": [
-      "Descent: Underground",
+      "Descent",
       "Descent Underground"
     ],
     "exe": "descent.exe"
+  },
+  {
+    "names": [
+      "Descent: Road to Legend"
+    ],
+    "exe": "descent road to legend\\road to legend.exe"
   },
   {
     "names": [
@@ -13193,7 +13200,7 @@
       "Devil May Cry 4: Special Edition",
       "Devil May Cry 4"
     ],
-    "exe": "devilmaycry4specialedition.exe"
+    "exe": "devilmaycry4_dx10.exe"
   },
   {
     "names": [
@@ -13248,7 +13255,7 @@
       "Diablo II",
       "Diablo 2"
     ],
-    "exe": "diablo ii\\game.exe"
+    "exe": "diablo ii.exe"
   },
   {
     "names": [
@@ -13280,7 +13287,7 @@
     "names": [
       "Diadra Empty"
     ],
-    "exe": "diadraempty154lw.exe"
+    "exe": "diadraempty.exe"
   },
   {
     "names": [
@@ -13952,7 +13959,7 @@
   },
   {
     "names": [
-      "DNF DUEL"
+      "DNF Duel"
     ],
     "exe": "win64\\dnfduel-win64-shipping.exe"
   },
@@ -14212,7 +14219,7 @@
     "names": [
       "Don't Starve Together"
     ],
-    "exe": "don't starve together\\bin\\dontstarve_steam.exe"
+    "exe": "don't starve together\\bin\\dontstarve.exe"
   },
   {
     "names": [
@@ -14500,7 +14507,7 @@
     "names": [
       "Dragon Age: Origins - Ultimate Edition"
     ],
-    "exe": "bin_ship\\daupdater.exe"
+    "exe": "bin_ship\\daoriginsconfig.exe"
   },
   {
     "names": [
@@ -14524,7 +14531,7 @@
     "names": [
       "Dragon Ball FighterZ"
     ],
-    "exe": "win64\\red-win64-shipping.exe"
+    "exe": "dbfighterz.exe"
   },
   {
     "names": [
@@ -14562,7 +14569,7 @@
       "Dragon Ball: Xenoverse 2",
       "DRAGON BALL XENOVERSE 2"
     ],
-    "exe": "db xenoverse 2\\xv2ins.exe"
+    "exe": "db xenoverse 2\\start.exe"
   },
   {
     "names": [
@@ -14709,7 +14716,7 @@
     "names": [
       "DragonSword: Awakening"
     ],
-    "exe": "dsclient.exe"
+    "exe": "dsclient-win64-shipping.exe"
   },
   {
     "names": [
@@ -15274,7 +15281,7 @@
     "names": [
       "Dune: Awakening"
     ],
-    "exe": "win64\\dunesandbox-win64-test.exe"
+    "exe": "duneawakening\\dunesandbox.exe"
   },
   {
     "names": [
@@ -15296,6 +15303,13 @@
   },
   {
     "names": [
+      "Dungeon and Fighter: Innovation Century",
+      "Dungeon & Fighter"
+    ],
+    "exe": "dnf.exe"
+  },
+  {
+    "names": [
       "Dungeon Clawler"
     ],
     "exe": "windows\\dungeonclawler.exe"
@@ -15311,7 +15325,7 @@
       "Dungeon Defenders II",
       "Dungeon Defenders 2"
     ],
-    "exe": "dungeon defenders 2\\dundef2\\binaries\\win64\\dungeondefenders.exe"
+    "exe": "dungeon defenders 2\\dundef2\\binaries\\win32\\dundefgame.exe"
   },
   {
     "names": [
@@ -15715,7 +15729,7 @@
     "names": [
       "EA Sports FC 24"
     ],
-    "exe": "ea sports fc 24\\fc24_trial.exe"
+    "exe": "ea sports fc 24\\fc24.exe"
   },
   {
     "names": [
@@ -15727,7 +15741,7 @@
     "names": [
       "EA Sports FC 26"
     ],
-    "exe": "ea sports fc 26\\fc26_showcase.exe"
+    "exe": "ea sports fc 26\\fc26.exe"
   },
   {
     "names": [
@@ -16121,7 +16135,7 @@
     "names": [
       "Elite: Dangerous"
     ],
-    "exe": "elitedangerous64.exe"
+    "exe": "elitedangerous.exe"
   },
   {
     "names": [
@@ -17002,7 +17016,7 @@
     "names": [
       "Europa Universalis III"
     ],
-    "exe": "eu3game.exe"
+    "exe": "eu3.exe"
   },
   {
     "names": [
@@ -17039,7 +17053,7 @@
     "names": [
       "EVE Online"
     ],
-    "exe": "exefile.exe"
+    "exe": "evelauncher.exe"
   },
   {
     "names": [
@@ -17111,7 +17125,7 @@
     "names": [
       "EverQuest"
     ],
-    "exe": "eqgame.exe"
+    "exe": "eqclient.exe"
   },
   {
     "names": [
@@ -17279,7 +17293,7 @@
     "names": [
       "EXODUS"
     ],
-    "exe": "exodus.exe"
+    "exe": "exodus-win64-shipping.exe"
   },
   {
     "names": [
@@ -17374,12 +17388,6 @@
   },
   {
     "names": [
-      "F.E.A.R."
-    ],
-    "exe": "fearxp2\\fearxp2.exe"
-  },
-  {
-    "names": [
       "F.E.A.R. 2: Project Origin"
     ],
     "exe": "fear2.exe"
@@ -17389,6 +17397,13 @@
       "F.E.A.R. 3"
     ],
     "exe": "f.e.a.r. 3.exe"
+  },
+  {
+    "names": [
+      "F.E.A.R.: First Encounter Assault Recon",
+      "F.E.A.R."
+    ],
+    "exe": "fear.exe"
   },
   {
     "names": [
@@ -17669,7 +17684,7 @@
       "Fall Guys: Ultimate Knockout",
       "糖豆人：終極淘汰賽"
     ],
-    "exe": "fallguys_client_game.exe"
+    "exe": "fallguys_client.exe"
   },
   {
     "names": [
@@ -17724,7 +17739,7 @@
     "names": [
       "Fallout 2"
     ],
-    "exe": "fallout2hr.exe"
+    "exe": "fallout2.exe"
   },
   {
     "names": [
@@ -17732,7 +17747,7 @@
       "Fallout 3 - Game of the Year Edition",
       "Fallout 3 GOTY edition"
     ],
-    "exe": "fallout 3 goty\\games for windows live disabler.exe"
+    "exe": "fallout 3 goty\\4gb_patch.exe"
   },
   {
     "names": [
@@ -17890,7 +17905,7 @@
     "names": [
       "Far Cry 3"
     ],
-    "exe": "farcry3_d3d11.exe"
+    "exe": "farcry3.exe"
   },
   {
     "names": [
@@ -18284,7 +18299,7 @@
   },
   {
     "names": [
-      "FEAR OF FAITH",
+      "Fear Of Faith",
       "FOF Demo"
     ],
     "exe": "win64\\chmvp-win64-shipping.exe"
@@ -18297,15 +18312,15 @@
   },
   {
     "names": [
-      "Fears to Fathom - Episode 2"
-    ],
-    "exe": "fears to fathom - episode 2\\fears to fathom - norwood hitchhike.exe"
-  },
-  {
-    "names": [
       "Fears to Fathom: Carson House"
     ],
     "exe": "fears to fathom - episode 1\\fears to fathom.exe"
+  },
+  {
+    "names": [
+      "Fears to Fathom: Home Alone"
+    ],
+    "exe": "fears to fathom - episode 2\\fears to fathom - norwood hitchhike.exe"
   },
   {
     "names": [
@@ -18527,7 +18542,7 @@
     "names": [
       "FIFA 19"
     ],
-    "exe": "fifa19\\fifa19.exe"
+    "exe": "fifa 19\\fifa19.exe"
   },
   {
     "names": [
@@ -18731,14 +18746,14 @@
     "names": [
       "FINAL FANTASY VIII"
     ],
-    "exe": "ff8_es.exe"
+    "exe": "ff8_en.exe"
   },
   {
     "names": [
       "FINAL FANTASY X/X-2 HD Remaster",
       "Final Fantasy X | X-2 HD Remaster"
     ],
-    "exe": "final fantasy ffx&ffx-2 hd remaster\\ffx.exe"
+    "exe": "ffx.exe"
   },
   {
     "names": [
@@ -18776,7 +18791,7 @@
       "FINAL FANTASY XIV ONLINE",
       "FINAL FANTASY XIV - A Realm Reborn"
     ],
-    "exe": "ffxiv.exe"
+    "exe": "boot\\ffxivboot.exe"
   },
   {
     "names": [
@@ -18795,7 +18810,7 @@
       "FINAL FANTASY XVI",
       "FINAL FANTASY XVI DEMO"
     ],
-    "exe": "final fantasy xvi\\ffxvi.exe"
+    "exe": "final fantasy xvi demo\\ffxvi_demo.exe"
   },
   {
     "names": [
@@ -18979,7 +18994,7 @@
   },
   {
     "names": [
-      "First Strike"
+      "First Strike: Classic"
     ],
     "exe": "firststrikefinalhour\\firststrikeclassic.exe"
   },
@@ -19158,7 +19173,7 @@
     "names": [
       "Flash Flash Revolution"
     ],
-    "exe": "r3air.exe"
+    "exe": "ffr.exe"
   },
   {
     "names": [
@@ -19773,7 +19788,7 @@
       "Fortnite",
       "Epic Games Launcher"
     ],
-    "exe": "fortniteclient-win64-shipping_eac_eos.exe"
+    "exe": "fortniteclient-win64-shipping.exe"
   },
   {
     "names": [
@@ -19827,7 +19842,7 @@
     "names": [
       "Forza Horizon 5"
     ],
-    "exe": "forzahorizon5\\forzahorizon5.exe"
+    "exe": "forzahorizon5.exe"
   },
   {
     "names": [
@@ -19924,14 +19939,14 @@
       "Fractured Space",
       "Fractured Space ?"
     ],
-    "exe": "spacegame-win64-shipping.exe"
+    "exe": "fractured space.exe"
   },
   {
     "names": [
       "FragPunk",
       "test"
     ],
-    "exe": "win64\\fragpunk.exe"
+    "exe": "fragpunk.exe"
   },
   {
     "names": [
@@ -19961,7 +19976,7 @@
     "names": [
       "Fran Bow"
     ],
-    "exe": "fran bow\\fran bow.exe"
+    "exe": "fran bow.exe"
   },
   {
     "names": [
@@ -20022,7 +20037,7 @@
       "Freestyle2: Street Basketball",
       "FreeStyle 2: Street Basketball"
     ],
-    "exe": "freestyle2\\changebin.exe"
+    "exe": "freestyle2.exe"
   },
   {
     "names": [
@@ -20515,12 +20530,6 @@
   },
   {
     "names": [
-      "Gacha Girls United"
-    ],
-    "exe": "gacha girls united\\gacha girls unite.exe"
-  },
-  {
-    "names": [
       "Gachi Heroes"
     ],
     "exe": "gachi heroes\\nw.exe"
@@ -20776,7 +20785,7 @@
     "names": [
       "Garfield Kart"
     ],
-    "exe": "garfieldkartnomulti.exe"
+    "exe": "garfield_master7.exe"
   },
   {
     "names": [
@@ -20794,7 +20803,7 @@
     "names": [
       "Garry's Mod"
     ],
-    "exe": "win64\\gmod.exe"
+    "exe": ">hl2.exe"
   },
   {
     "names": [
@@ -20915,7 +20924,7 @@
     "names": [
       "Gears 5"
     ],
-    "exe": "steam\\gears5.exe"
+    "exe": "gears5.exe"
   },
   {
     "names": [
@@ -21024,7 +21033,7 @@
     "names": [
       "Geometry Dash"
     ],
-    "exe": "geometrydash.exe"
+    "exe": "geometry dash\\geometrydash.exe"
   },
   {
     "names": [
@@ -21950,13 +21959,13 @@
       "Grand Theft Auto 4",
       "Grand Theft Auto IV: The Complete Edition"
     ],
-    "exe": "gtaiv\\playgtaiv.exe"
+    "exe": "gtaiv.exe"
   },
   {
     "names": [
       "Grand Theft Auto V Enhanced"
     ],
-    "exe": "grand theft auto v enhanced\\gta5_enhanced_be.exe"
+    "exe": "grand theft auto v enhanced\\gta5_enhanced.exe"
   },
   {
     "names": [
@@ -21964,7 +21973,7 @@
       "Grand Theft Auto V",
       "Grand Theft Auto V Enhanced"
     ],
-    "exe": "grand theft auto v\\gta5.exe"
+    "exe": "grand theft auto v\\fivem.exe"
   },
   {
     "names": [
@@ -21988,7 +21997,7 @@
     "names": [
       "Grand Theft Auto: Vice City"
     ],
-    "exe": "gta-vc.exe"
+    "exe": "grand theft auto vice city\\testapp.exe"
   },
   {
     "names": [
@@ -22073,7 +22082,7 @@
     "names": [
       "Grav"
     ],
-    "exe": "caggameserver.exe"
+    "exe": "caggame-win64-shipping.exe"
   },
   {
     "names": [
@@ -22208,7 +22217,7 @@
     "names": [
       "Grid 2"
     ],
-    "exe": "grid2_avx.exe"
+    "exe": "grid2.exe"
   },
   {
     "names": [
@@ -22360,7 +22369,7 @@
       "Grounded 2",
       "OE - Augusta"
     ],
-    "exe": "wingrts\\grounded2-wingrts-shipping.exe"
+    "exe": "wingdk\\grounded2-wingdk-shipping.exe"
   },
   {
     "names": [
@@ -22530,7 +22539,7 @@
       "Guilty Gear Xrd: Revelator",
       "Guilty Gear Xrd -REVELATOR-"
     ],
-    "exe": "guiltygearxrd.exe"
+    "exe": "guilty gear xrd -revelator-\\binaries\\win32\\bootggxrd.exe"
   },
   {
     "names": [
@@ -22927,7 +22936,7 @@
       "Half-Life 2",
       "HλLF-LIFE²"
     ],
-    "exe": "hl2hl2.exe"
+    "exe": ">hl2.exe"
   },
   {
     "names": [
@@ -23011,7 +23020,7 @@
     "names": [
       "Halo Infinite"
     ],
-    "exe": "halo infinite\\haloinfinite.exe"
+    "exe": "game\\haloinfinite.exe"
   },
   {
     "names": [
@@ -23047,7 +23056,7 @@
     "names": [
       "Halo: The Master Chief Collection"
     ],
-    "exe": "win64\\mcc-win64-shipping.exe"
+    "exe": "mcc-win64-shipping.exe"
   },
   {
     "names": [
@@ -23576,13 +23585,13 @@
     "names": [
       "Hearts of Iron III"
     ],
-    "exe": "hoi3_tfh_kor.exe"
+    "exe": "hoi3.exe"
   },
   {
     "names": [
       "Hearts of Iron IV"
     ],
-    "exe": "hoi4.exe"
+    "exe": "hearts of iron iv\\hoi4.exe"
   },
   {
     "names": [
@@ -24212,7 +24221,7 @@
     "names": [
       "Heroes & Generals"
     ],
-    "exe": "heroesandgeneralsdesktop.exe"
+    "exe": "heroes & generals\\hng_be.exe"
   },
   {
     "names": [
@@ -24245,7 +24254,7 @@
       "Heroes of Might and Magic V",
       "Heroes of Might & Magic V"
     ],
-    "exe": "h5_game.exe"
+    "exe": "bina1\\testapp.exe"
   },
   {
     "names": [
@@ -24888,7 +24897,7 @@
     "names": [
       "Homesick"
     ],
-    "exe": "homesick\\binaries\\win64\\udk.exe"
+    "exe": "homesick\\binaries\\win32\\udk.exe"
   },
   {
     "names": [
@@ -24914,7 +24923,7 @@
       "Homeworld: Remastered Collection",
       "Homeworld Remastered Collection"
     ],
-    "exe": "releaseeos\\homeworldrm.exe"
+    "exe": "release\\homeworldrm.exe"
   },
   {
     "names": [
@@ -25066,7 +25075,7 @@
       "Hoshizora no Memoria: Wish Upon a Shooting Star HD",
       "Hoshizora no Memoria -Wish Upon a Shooting Star- HD"
     ],
-    "exe": "memoria.exe"
+    "exe": "hoshimemo.exe"
   },
   {
     "names": [
@@ -26646,13 +26655,13 @@
     "names": [
       "Insurgency"
     ],
-    "exe": "insurgency_be.exe"
+    "exe": "insurgency.exe"
   },
   {
     "names": [
       "Insurgency: Sandstorm"
     ],
-    "exe": "win64\\insurgencyclient-win64-test.exe"
+    "exe": "insurgencyclient-win64-shipping.exe"
   },
   {
     "names": [
@@ -26833,7 +26842,7 @@
     "names": [
       "inZOI"
     ],
-    "exe": "win64\\inzoi-win64-shipping.exe"
+    "exe": "win64\\blueclient-win64-shipping.exe"
   },
   {
     "names": [
@@ -26852,7 +26861,7 @@
       "iRacing",
       "iRacing.com Race Simulation"
     ],
-    "exe": "iracingsim64.exe"
+    "exe": "iracingsim.exe"
   },
   {
     "names": [
@@ -28039,7 +28048,7 @@
       "Kerbal Space Program",
       "Kerbal Space Programme"
     ],
-    "exe": "ksp_x64.exe"
+    "exe": "ksp.exe"
   },
   {
     "names": [
@@ -28365,7 +28374,7 @@
   },
   {
     "names": [
-      "King's Quest"
+      "King's Quest: Chapter I - A Knight to Remember"
     ],
     "exe": "win\\kingsquest.exe"
   },
@@ -28771,7 +28780,7 @@
       "KovaaK's",
       "KovaaK's FPS Aim Trainer"
     ],
-    "exe": "win64\\fpsaimtrainer-win64-shipping.exe"
+    "exe": "fpsaimtrainer\\fpsaimtrainer.exe"
   },
   {
     "names": [
@@ -28994,7 +29003,7 @@
     "names": [
       "Landmark"
     ],
-    "exe": "landmark64.exe"
+    "exe": "landmark\\launchpad.exe"
   },
   {
     "names": [
@@ -29249,7 +29258,7 @@
       "League of Legends",
       "League of Legends (TW)"
     ],
-    "exe": "leagueclientux.exe"
+    "exe": "garenalolth\\gamedata\\apps\\lolth\\lolex.exe"
   },
   {
     "names": [
@@ -29507,7 +29516,7 @@
       "LEGO Marvel's Avengers",
       "LEGO? MARVEL's Avengers"
     ],
-    "exe": "legomarvelavengers_dx11.exe"
+    "exe": "legomarvelavengers.exe"
   },
   {
     "names": [
@@ -29579,7 +29588,7 @@
   },
   {
     "names": [
-      "Leisure Suit Larry 1 - In the Land of the Lounge Lizards"
+      "Leisure Suit Larry 1: In the Land of the Lounge Lizards"
     ],
     "exe": "scummvm\\scummvm.exe"
   },
@@ -29629,7 +29638,7 @@
     "names": [
       "Let It Die"
     ],
-    "exe": "win64\\brggame-steam.exe"
+    "exe": "brggame-steam.exe"
   },
   {
     "names": [
@@ -29962,7 +29971,7 @@
     "names": [
       "Line of Sight"
     ],
-    "exe": "win32\\lsgame.exe"
+    "exe": "lsgame_be.exe"
   },
   {
     "names": [
@@ -30373,7 +30382,7 @@
     "names": [
       "Lords of the Fallen"
     ],
-    "exe": "lordsofthefallen.exe"
+    "exe": "lords of the fallen\\lotf2.exe"
   },
   {
     "names": [
@@ -31016,7 +31025,7 @@
     "names": [
       "Mabinogi"
     ],
-    "exe": "mabinogi\\client.exe"
+    "exe": "mabinogi.exe"
   },
   {
     "names": [
@@ -31612,7 +31621,7 @@
     "names": [
       "MapleStory"
     ],
-    "exe": "maplestory\\maplestory.exe"
+    "exe": "maple\\maplestory.exe"
   },
   {
     "names": [
@@ -31673,7 +31682,7 @@
     "names": [
       "March of Giants"
     ],
-    "exe": "thelineclient.exe"
+    "exe": "thelineclient-win64-shipping.exe"
   },
   {
     "names": [
@@ -31751,13 +31760,13 @@
     "names": [
       "Marvel Heroes"
     ],
-    "exe": "marvelheroesomega.exe"
+    "exe": "marvelheroes2015.exe"
   },
   {
     "names": [
       "Marvel Heroes 2016"
     ],
-    "exe": "marvelheroesomega.exe"
+    "exe": "marvelheroes2016.exe"
   },
   {
     "names": [
@@ -31861,7 +31870,7 @@
     "names": [
       "Mass Effect 2"
     ],
-    "exe": "masseffect2.exe"
+    "exe": "mass effect 2\\binaries\\me2game.exe"
   },
   {
     "names": [
@@ -32086,13 +32095,13 @@
     "names": [
       "MechWarrior Online"
     ],
-    "exe": "mwoclient.exe"
+    "exe": "mechwarrioronline.exe"
   },
   {
     "names": [
       "MechWarrior: Living Legends"
     ],
-    "exe": "mwlllauncher.exe"
+    "exe": "crysis wars\\bin64\\crysis.exe"
   },
   {
     "names": [
@@ -32123,7 +32132,7 @@
       "Medieval II: Total War",
       "Total War: MEDIEVAL II - Definitive Edition"
     ],
-    "exe": "ss6.3\\ss_setup.exe"
+    "exe": "divide_and_conquer\\large address aware.exe"
   },
   {
     "names": [
@@ -32387,13 +32396,13 @@
     "names": [
       "Men of War: Assault Squad"
     ],
-    "exe": "mow_assault_squad_ed.exe"
+    "exe": "mow_assault_squad.exe"
   },
   {
     "names": [
       "Men of War: Assault Squad 2"
     ],
-    "exe": "mowas_2.exe"
+    "exe": "mowas2.exe"
   },
   {
     "names": [
@@ -32546,7 +32555,7 @@
       "Metal Gear Solid V: The Phantom Pain",
       "Metal Gear Online 3"
     ],
-    "exe": "mgsvtpp.exe"
+    "exe": "mgsvmgo.exe"
   },
   {
     "names": [
@@ -32697,7 +32706,7 @@
       "Metro 2033 Redux",
       "Metro 2033"
     ],
-    "exe": "metro2033.exe"
+    "exe": "metro 2033 redux\\metro.exe"
   },
   {
     "names": [
@@ -33151,7 +33160,7 @@
       "Minecraft Launcher",
       "Minecraft Windows 10 Edition"
     ],
-    "exe": "content\\minecraft.exe"
+    "exe": ">javaw.exe"
   },
   {
     "names": [
@@ -34060,7 +34069,7 @@
     "names": [
       "Moonbase Alpha"
     ],
-    "exe": "physx\\physx_8.10.29_systemsoftware.exe"
+    "exe": "moonbasealphagame.exe"
   },
   {
     "names": [
@@ -34138,7 +34147,7 @@
     "names": [
       "MORDHAU"
     ],
-    "exe": "win64\\mordhau-win64-shipping.exe"
+    "exe": "mordhau-win64-shipping.exe"
   },
   {
     "names": [
@@ -34324,7 +34333,7 @@
     "names": [
       "Mount & Blade: Warband"
     ],
-    "exe": "wse\\wseloader.exe"
+    "exe": "mountblade warband\\battlesizer.exe"
   },
   {
     "names": [
@@ -34659,7 +34668,7 @@
     "names": [
       "Mutant Year Zero: Road to Eden"
     ],
-    "exe": "zoneue4-win64-shipping.exe"
+    "exe": "win64\\zoneue4-win64-shipping.exe"
   },
   {
     "names": [
@@ -35196,7 +35205,7 @@
     "names": [
       "Naruto Shippuden: Ultimate Ninja Storm 4"
     ],
-    "exe": "naruto shippuden ultimate ninja storm 4\\x360ce_x64.exe"
+    "exe": "naruto shippuden ultimate ninja storm 4\\x360ce.exe"
   },
   {
     "names": [
@@ -35553,7 +35562,7 @@
   },
   {
     "names": [
-      "Neighbours From Hell Compilation",
+      "Neighbours from Hell: Compilation",
       "Neighbours from Hell"
     ],
     "exe": "neighbours from hell\\bin\\game.exe"
@@ -35574,7 +35583,7 @@
     "names": [
       "Nekome: Nazi Hunter"
     ],
-    "exe": "nekomesteamdemo-win64-shipping.exe"
+    "exe": "nekomedemo.exe"
   },
   {
     "names": [
@@ -35813,7 +35822,7 @@
       "Neverwinter",
       "Neverwinter Online"
     ],
-    "exe": "neverwinter\\live\\gameclient.exe"
+    "exe": "neverwinter.exe"
   },
   {
     "names": [
@@ -35869,7 +35878,7 @@
       "New World: Aeternum",
       "New World"
     ],
-    "exe": "newworldlauncher.exe"
+    "exe": "bin64\\newworld.exe"
   },
   {
     "names": [
@@ -35997,7 +36006,7 @@
       "NieR:Automata",
       "NieR:Automata™"
     ],
-    "exe": "nierautomata\\naiom-gui.exe"
+    "exe": "nierautomata.exe"
   },
   {
     "names": [
@@ -36415,6 +36424,12 @@
       "Nobody: The Turnaround"
     ],
     "exe": "nobody\\nobody.exe"
+  },
+  {
+    "names": [
+      "Nobunaga's Ambition: Rebirth"
+    ],
+    "exe": "nobu16\\nobu16.exe"
   },
   {
     "names": [
@@ -36978,7 +36993,7 @@
   },
   {
     "names": [
-      "OFF"
+      "Off"
     ],
     "exe": "off\\off.exe"
   },
@@ -37413,7 +37428,7 @@
     "names": [
       "Onimusha: Way of the Sword"
     ],
-    "exe": "onimushawots_demo.exe"
+    "exe": "onimushawots.exe"
   },
   {
     "names": [
@@ -37498,7 +37513,7 @@
     "names": [
       "Onward"
     ],
-    "exe": "onward\\onward.exe"
+    "exe": "onward.exe"
   },
   {
     "names": [
@@ -37974,7 +37989,7 @@
       "Outlast II",
       "Outlast 2"
     ],
-    "exe": "win64\\outlast2.exe"
+    "exe": "outlast2.exe"
   },
   {
     "names": [
@@ -38058,7 +38073,7 @@
     "names": [
       "Overcooked! 2"
     ],
-    "exe": "overcooked2.exe"
+    "exe": "overcooked! 2\\overcooked2.exe"
   },
   {
     "names": [
@@ -38719,7 +38734,7 @@
     "names": [
       "Path of Exile"
     ],
-    "exe": "poe\\pathofexile.exe"
+    "exe": "path of exile taiwan\\pathofexile.exe"
   },
   {
     "names": [
@@ -38846,7 +38861,7 @@
     "names": [
       "PAYDAY 2"
     ],
-    "exe": "payday2_win32_release.exe"
+    "exe": "payday 2\\payday2_win32_release_vr.exe"
   },
   {
     "names": [
@@ -38870,7 +38885,7 @@
     "names": [
       "PCSX2"
     ],
-    "exe": "pcsx2.exe"
+    "exe": "pcsx2-r5875.exe"
   },
   {
     "names": [
@@ -38924,7 +38939,7 @@
     "names": [
       "Peggle Deluxe"
     ],
-    "exe": "peggle\\popcapgame1.exe"
+    "exe": "peggle deluxe\\peggle.exe"
   },
   {
     "names": [
@@ -39328,7 +39343,7 @@
   },
   {
     "names": [
-      "PICO PARK:Classic Edition",
+      "Pico Park: Classic Edition",
       "PICO PARK"
     ],
     "exe": "pico_park\\pico_park.exe"
@@ -39397,7 +39412,7 @@
     "names": [
       "Pinball Arcade"
     ],
-    "exe": "pinballarcade.exe"
+    "exe": "pinaball arcade.exe"
   },
   {
     "names": [
@@ -39455,7 +39470,7 @@
   },
   {
     "names": [
-      "PIPE"
+      "Pipe Dream"
     ],
     "exe": "pipe\\pipe.exe"
   },
@@ -39535,7 +39550,7 @@
     "names": [
       "Pixel Dungeon VR"
     ],
-    "exe": "pixel_dungeons.exe"
+    "exe": "pixel dungeon\\pd.exe"
   },
   {
     "names": [
@@ -39785,7 +39800,7 @@
     "names": [
       "PlanetSide 2"
     ],
-    "exe": "planetside2_x86.exe"
+    "exe": "planetside2_x64.exe"
   },
   {
     "names": [
@@ -39822,7 +39837,7 @@
     "names": [
       "Plants vs. Zombies: Replanted"
     ],
-    "exe": "pvz replanted\\replanted.exe"
+    "exe": "pvz replanted - pc\\replanted.exe"
   },
   {
     "names": [
@@ -39983,7 +39998,7 @@
   },
   {
     "names": [
-      "Poker Legends: Tournaments"
+      "Poker Legends: Texas Hold'em"
     ],
     "exe": "pokerlegends\\pokerlegends.exe"
   },
@@ -40001,7 +40016,7 @@
   },
   {
     "names": [
-      "PokerStars"
+      "PokerStars: Online Poker Games"
     ],
     "exe": "pokerstars.exe"
   },
@@ -40070,7 +40085,7 @@
     "names": [
       "POLYGON"
     ],
-    "exe": "win64\\polygon-win64-shipping.exe"
+    "exe": "polygon\\polygon.exe"
   },
   {
     "names": [
@@ -40491,7 +40506,7 @@
     "names": [
       "Prime World"
     ],
-    "exe": "pw_game.exe"
+    "exe": "prime world\\castle\\castle.exe"
   },
   {
     "names": [
@@ -40509,7 +40524,7 @@
     "names": [
       "Prince of Persia"
     ],
-    "exe": "princeofpersia_launcher.exe"
+    "exe": "prince of persia\\launcher\\launcher.exe"
   },
   {
     "names": [
@@ -40943,7 +40958,7 @@
     "names": [
       "Project Zomboid"
     ],
-    "exe": "projectzomboid64.exe"
+    "exe": "projectzomboid32.exe"
   },
   {
     "names": [
@@ -41089,7 +41104,7 @@
   },
   {
     "names": [
-      "PUBG LITE"
+      "PUBG Lite"
     ],
     "exe": "pubglite-win64-shipping.exe"
   },
@@ -41098,7 +41113,7 @@
       "PUBG: BATTLEGROUNDS",
       "PUBG"
     ],
-    "exe": "win64\\tslgame_uc.exe"
+    "exe": "tslgame.exe"
   },
   {
     "names": [
@@ -41378,7 +41393,7 @@
     "names": [
       "Quake Live"
     ],
-    "exe": "quakelive_steam.exe"
+    "exe": "quakelive.exe"
   },
   {
     "names": [
@@ -41450,7 +41465,7 @@
     "names": [
       "Quiplash"
     ],
-    "exe": "quiplash\\quiplash.exe"
+    "exe": "quiplash.exe"
   },
   {
     "names": [
@@ -41638,7 +41653,7 @@
       "Ragnarok Online",
       "Ragnarok Online Classic"
     ],
-    "exe": "ragexe.exe"
+    "exe": "clragexe.exe"
   },
   {
     "names": [
@@ -41650,13 +41665,13 @@
     "names": [
       "Ragnarok: The New World"
     ],
-    "exe": "roworldsea\\downloader.exe"
+    "exe": "roworld\\game.exe"
   },
   {
     "names": [
       "Raid: Shadow Legends"
     ],
-    "exe": "raid.exe"
+    "exe": "build\\raid.exe"
   },
   {
     "names": [
@@ -41749,7 +41764,7 @@
       "Tom Clancy's Rainbow Six Siege",
       "Tom Clancy's Rainbow Six? Siege"
     ],
-    "exe": "rainbowsix_be.exe"
+    "exe": "rainbowsix.exe"
   },
   {
     "names": [
@@ -41929,7 +41944,7 @@
     "names": [
       "Re-Volt"
     ],
-    "exe": "rvgl.exe"
+    "exe": "revolt.exe"
   },
   {
     "names": [
@@ -42044,7 +42059,7 @@
     "names": [
       "Rebel Galaxy"
     ],
-    "exe": "rebelgalaxysteam.exe"
+    "exe": "rebelgalaxygog.exe"
   },
   {
     "names": [
@@ -42074,7 +42089,7 @@
     "names": [
       "Rec Room"
     ],
-    "exe": "recroom\\recroom.exe"
+    "exe": "recroom.exe"
   },
   {
     "names": [
@@ -42511,17 +42526,17 @@
   },
   {
     "names": [
-      "Resident Evil 4 Chainsaw Demo",
-      "BIOHAZARD RE:4 Chainsaw Demo"
-    ],
-    "exe": "resident evil 4  biohazard re4 chainsaw demo\\re4demo.exe"
-  },
-  {
-    "names": [
       "Resident Evil 4: Ultimate HD Edition",
       "Resident Evil 4 HD"
     ],
     "exe": "bio4.exe"
+  },
+  {
+    "names": [
+      "Resident Evil 4: VR Mode",
+      "BIOHAZARD RE:4 Chainsaw Demo"
+    ],
+    "exe": "resident evil 4  biohazard re4 chainsaw demo\\re4demo.exe"
   },
   {
     "names": [
@@ -42918,7 +42933,7 @@
     "names": [
       "Rift"
     ],
-    "exe": "rift_x64.exe"
+    "exe": "rift.exe"
   },
   {
     "names": [
@@ -42960,7 +42975,7 @@
     "names": [
       "RimWorld"
     ],
-    "exe": "rimworldwin.exe"
+    "exe": "rimworld914win.exe"
   },
   {
     "names": [
@@ -43010,7 +43025,7 @@
       "Rise of Agon",
       "Darkfall Rise of Agon"
     ],
-    "exe": "darkfallroa\\darkfall_roa.exe"
+    "exe": "darkfall roa\\darkfall_roa.exe"
   },
   {
     "names": [
@@ -43053,7 +43068,7 @@
       "Rise of Nations: Extended Edition",
       "Rise of Nations Extended"
     ],
-    "exe": "rise of nations\\riseofnations.exe"
+    "exe": "rise of nations\\patriots.exe"
   },
   {
     "names": [
@@ -43096,7 +43111,7 @@
       "Rising Storm/Red Orchestra 2 Multiplayer",
       "Rising Storm/Red Orchestra 2"
     ],
-    "exe": "windows\\pbsvc_hos.exe"
+    "exe": "rogame.exe"
   },
   {
     "names": [
@@ -43114,7 +43129,7 @@
     "names": [
       "Risk of Rain 2"
     ],
-    "exe": "risk of rain 2\\risk of rain 2.exe"
+    "exe": "risk of rain 2.exe"
   },
   {
     "names": [
@@ -43252,7 +43267,7 @@
     "names": [
       "ROBLOX"
     ],
-    "exe": "robloxplayerbeta.exe"
+    "exe": "roblox.exe"
   },
   {
     "names": [
@@ -43428,7 +43443,7 @@
       "Rocksmith2014",
       "Rocksmith® 2014 Edition - Remastered"
     ],
-    "exe": "rocksmith2014\\rocksmith2014.exe"
+    "exe": "rocksmith2014.exe"
   },
   {
     "names": [
@@ -43736,7 +43751,7 @@
       "Rosenkreuzstilette",
       "Rosenkreuzstilette Grollschwert"
     ],
-    "exe": "rks_e.exe"
+    "exe": "rks.exe"
   },
   {
     "names": [
@@ -43967,7 +43982,7 @@
       "RuneScape 3",
       "RuneScape Launcher 2.2.4"
     ],
-    "exe": "osbuddy64.exe"
+    "exe": "jagexcache\\jagexlauncher\\bin\\jagexlauncher.exe"
   },
   {
     "names": [
@@ -44051,7 +44066,7 @@
     "names": [
       "Rust"
     ],
-    "exe": "rust\\rustclient.exe"
+    "exe": "rust.exe"
   },
   {
     "names": [
@@ -44149,7 +44164,7 @@
       "S.K.I.L.L. - Special Force 2",
       "Special Force 2 SEA"
     ],
-    "exe": "skill\\dfufg.exe"
+    "exe": "games\\specialforce2\\binaries\\win32\\sf2.exe"
   },
   {
     "names": [
@@ -44622,7 +44637,7 @@
     "names": [
       "Satisfactory"
     ],
-    "exe": "win64\\factorygame-win64-shipping.exe"
+    "exe": "factorygame-win64-shipping.exe"
   },
   {
     "names": [
@@ -44768,7 +44783,7 @@
     "names": [
       "Schedule I"
     ],
-    "exe": "schedule i\\schedule i.exe"
+    "exe": "schedule i demo\\schedule i free sample.exe"
   },
   {
     "names": [
@@ -45101,7 +45116,7 @@
     "names": [
       "Sea of Thieves"
     ],
-    "exe": "sotgame.exe"
+    "exe": "content\\seaofthieves.exe"
   },
   {
     "names": [
@@ -45191,7 +45206,7 @@
     "names": [
       "Secret World Legends"
     ],
-    "exe": "secretworldlegendsdx11.exe"
+    "exe": "secretworldlegends.exe"
   },
   {
     "names": [
@@ -45623,7 +45638,7 @@
       "Shadow Complex Remastered",
       "Shadow Complex"
     ],
-    "exe": "shadowcomplex-win32.exe"
+    "exe": "shadowcomplex-win32-egl.exe"
   },
   {
     "names": [
@@ -45653,7 +45668,7 @@
     "names": [
       "Shadow of the Tomb Raider"
     ],
-    "exe": "sottr.exe"
+    "exe": "shadow of the tomb raider\\sottr.exe"
   },
   {
     "names": [
@@ -45932,7 +45947,7 @@
     "names": [
       "Shattered Skies"
     ],
-    "exe": "shatteredskies\\lms.exe"
+    "exe": "shatteredskies.exe"
   },
   {
     "names": [
@@ -46419,7 +46434,7 @@
       "Sid Meier's Civilization: Beyond Earth",
       "Civilization Beyond Earth"
     ],
-    "exe": "civilizationbe_mantle.exe"
+    "exe": "civilizationbe_dx11.exe"
   },
   {
     "names": [
@@ -46588,7 +46603,7 @@
     "names": [
       "Silver Palace"
     ],
-    "exe": "silverpalaceclient-win64-shipping.exe"
+    "exe": "silver palace.exe"
   },
   {
     "names": [
@@ -47330,13 +47345,13 @@
     "names": [
       "SMITE"
     ],
-    "exe": "smiteeac.exe"
+    "exe": "smite.exe"
   },
   {
     "names": [
       "SMITE 2"
     ],
-    "exe": "windows\\hemingway.exe"
+    "exe": "win64\\hemingway-win64-shipping.exe"
   },
   {
     "names": [
@@ -47426,7 +47441,7 @@
     "names": [
       "Sniper Elite 4"
     ],
-    "exe": "sniperelite4.exe"
+    "exe": "bin\\sniperelite4_dx11.exe"
   },
   {
     "names": [
@@ -47559,7 +47574,7 @@
     "names": [
       "Snowbreak: Containment Zone"
     ],
-    "exe": "snowbreak\\game\\game\\binaries\\win64\\game.exe"
+    "exe": "snowbreak\\game\\binaries\\win64\\game.exe"
   },
   {
     "names": [
@@ -47795,7 +47810,7 @@
       "Sonic Adventure 2",
       "Sonic Adventure™ 2"
     ],
-    "exe": "sonic2app.exe"
+    "exe": "sonic adventure 2\\sa2modmanager.exe"
   },
   {
     "names": [
@@ -48404,7 +48419,7 @@
     "names": [
       "Spellcraft"
     ],
-    "exe": "spellcraft-gamelab.exe"
+    "exe": "spellcraft dev (staging)\\spellcraft.exe"
   },
   {
     "names": [
@@ -48786,7 +48801,7 @@
     "names": [
       "Squad 44"
     ],
-    "exe": "win64\\postscriptum.exe"
+    "exe": "postscriptum.exe"
   },
   {
     "names": [
@@ -48846,7 +48861,7 @@
     "names": [
       "STALZONE"
     ],
-    "exe": "bin\\stalzonew.exe"
+    "exe": "bin\\stalcraftw.exe"
   },
   {
     "names": [
@@ -49008,7 +49023,7 @@
       "STAR WARS Jedi - Fallen Order™",
       "STAR WARS Jedi: Fallen Order™"
     ],
-    "exe": "win64\\starwarsjedifallenorder.exe"
+    "exe": "starwarsjedifallenorder.exe"
   },
   {
     "names": [
@@ -49061,7 +49076,7 @@
       "Star Wars: Empire at War - Gold Pack",
       "Star Wars: Empire at War"
     ],
-    "exe": "sweaw.exe"
+    "exe": "starwarsg.exe"
   },
   {
     "names": [
@@ -49073,7 +49088,7 @@
     "names": [
       "Star Wars: Galactic Battlegrounds Saga"
     ],
-    "exe": "swgbwide_x1.exe"
+    "exe": "battlegrounds.exe"
   },
   {
     "names": [
@@ -49085,7 +49100,7 @@
     "names": [
       "Star Wars: Jedi Knight - Dark Forces II"
     ],
-    "exe": "jk.exe"
+    "exe": "jedi.exe"
   },
   {
     "names": [
@@ -49093,7 +49108,7 @@
       "STAR WARS™ Jedi Knight: Jedi Academy™",
       "Star Wars Jedi Knight"
     ],
-    "exe": "jediacademy.exe"
+    "exe": "gamedata\\movieduels.x86.exe"
   },
   {
     "names": [
@@ -49106,7 +49121,7 @@
       "Star Wars: Jedi Knight II - Jedi Outcast",
       "Star Wars Jedi Knight II"
     ],
-    "exe": "jk2sp.exe"
+    "exe": "jk2mp.exe"
   },
   {
     "names": [
@@ -49236,7 +49251,7 @@
     "names": [
       "Starbound"
     ],
-    "exe": "starbound_opengl.exe"
+    "exe": "starbound.exe"
   },
   {
     "names": [
@@ -49262,7 +49277,7 @@
       "Starcraft 2",
       "Starcraft II"
     ],
-    "exe": "starcraft ii.exe"
+    "exe": "sc2.exe"
   },
   {
     "names": [
@@ -49280,7 +49295,7 @@
     "names": [
       "Stardew Valley"
     ],
-    "exe": "stardew valley\\stardew valley.exe"
+    "exe": "stardew valley.exe"
   },
   {
     "names": [
@@ -49769,7 +49784,7 @@
     "names": [
       "Storm Lancers"
     ],
-    "exe": "stormlancersdemo.exe"
+    "exe": "stormheartsteam-win64-shipping.exe"
   },
   {
     "names": [
@@ -49915,7 +49930,7 @@
     "names": [
       "Stranger Than Heaven"
     ],
-    "exe": "strangerthanheaven.exe"
+    "exe": "stranger than heaven.exe"
   },
   {
     "names": [
@@ -50254,7 +50269,7 @@
     "names": [
       "Subnautica: Below Zero"
     ],
-    "exe": "subnauticazero\\subnauticazero.exe"
+    "exe": "subnauticazero.exe"
   },
   {
     "names": [
@@ -51019,7 +51034,7 @@
       "Loki",
       "SUPERVIVE Demo"
     ],
-    "exe": "loki.exe"
+    "exe": "loki-win64-shipping.exe"
   },
   {
     "names": [
@@ -51589,7 +51604,7 @@
     "names": [
       "System Shock 2"
     ],
-    "exe": "system shock2.exe"
+    "exe": "shock2.exe"
   },
   {
     "names": [
@@ -51898,7 +51913,7 @@
       "Tales of Monkey Island: Chapter 4 - The Trial and Execution of Guybrush Threepwood",
       "Tales of Monkey Island: Chapter 5 - Rise of the Pirate God"
     ],
-    "exe": "monkeyisland102.exe"
+    "exe": "monkeyisland101.exe"
   },
   {
     "names": [
@@ -51946,7 +51961,7 @@
     "names": [
       "Tales of Zestiria"
     ],
-    "exe": "tales of zestiria\\tales of zestiria.exe"
+    "exe": "tales of zestiria.exe"
   },
   {
     "names": [
@@ -52012,7 +52027,7 @@
     "names": [
       "Tanki Online"
     ],
-    "exe": "common\\tanki online.exe"
+    "exe": "backup\\tanki online.exe"
   },
   {
     "names": [
@@ -52022,7 +52037,7 @@
   },
   {
     "names": [
-      "Taora : Beginning"
+      "Taora: Beginning"
     ],
     "exe": "taora  beginning\\taora beginning.exe"
   },
@@ -52170,7 +52185,7 @@
       "Tavern Talk",
       "Tavern Talk Demo"
     ],
-    "exe": "tavern talk\\tavern talk.exe"
+    "exe": "tavern talk demo\\tavern talk demo.exe"
   },
   {
     "names": [
@@ -52265,7 +52280,7 @@
   },
   {
     "names": [
-      "Technicity: Prologue"
+      "Technicity"
     ],
     "exe": "technicity prologue\\technicity.exe"
   },
@@ -52503,12 +52518,6 @@
   },
   {
     "names": [
-      "Tetris"
-    ],
-    "exe": "tetris.exe"
-  },
-  {
-    "names": [
       "Tetris Effect: Connected"
     ],
     "exe": "win64\\tetriseffect-win64-shipping.exe"
@@ -52518,6 +52527,12 @@
       "Tetris for Two"
     ],
     "exe": "tetris_for_two\\game.exe"
+  },
+  {
+    "names": [
+      "Tetris Online Poland"
+    ],
+    "exe": "tetris.exe"
   },
   {
     "names": [
@@ -52772,13 +52787,13 @@
     "names": [
       "The Binding of Isaac"
     ],
-    "exe": "isaac.exe"
+    "exe": "binding_of_isaac.exe"
   },
   {
     "names": [
       "The Binding of Isaac: Rebirth"
     ],
-    "exe": "isaacanimationeditor\\isaacanimationeditor.exe"
+    "exe": "isaac-ng.exe"
   },
   {
     "names": [
@@ -53084,7 +53099,7 @@
     "names": [
       "The Crew 2"
     ],
-    "exe": "thecrew2.exe"
+    "exe": "the crew 2\\thecrew2.exe"
   },
   {
     "names": [
@@ -53142,7 +53157,7 @@
   },
   {
     "names": [
-      "The Dark Pictures Anthology: The Devil in Me - Friend's Pass"
+      "The Dark Pictures Anthology: The Devil In Me - Friend's Pass"
     ],
     "exe": "win64\\thedevilinmetrial-win64-shipping.exe"
   },
@@ -53295,7 +53310,7 @@
       "The Elder Scrolls III: Morrowind",
       "Morrowind Launcher"
     ],
-    "exe": "morrowind\\moinstaller.exe"
+    "exe": "mlox\\mlox.exe"
   },
   {
     "names": [
@@ -53314,7 +53329,7 @@
       "The Elder Scrolls Online",
       "The Elder Scrolls Online: Tamriel Unlimited"
     ],
-    "exe": "game\\client\\eso64.exe"
+    "exe": "bethesda.net_launcher.exe"
   },
   {
     "names": [
@@ -53322,7 +53337,7 @@
       "Skyrim",
       "Skyrim - Legendary Edition"
     ],
-    "exe": "skyrimlauncher.exe"
+    "exe": "skyrim special edition\\skyrimselauncher.exe"
   },
   {
     "names": [
@@ -53385,7 +53400,7 @@
     "names": [
       "The Escapists"
     ],
-    "exe": "theescapists.exe"
+    "exe": "the escapists\\theescapists_eur.exe"
   },
   {
     "names": [
@@ -53475,7 +53490,7 @@
     "names": [
       "THE FINALS"
     ],
-    "exe": "wingdk\\discovery-d.exe"
+    "exe": "win64\\discovery.exe"
   },
   {
     "names": [
@@ -54006,7 +54021,7 @@
     "names": [
       "The Lab"
     ],
-    "exe": "win64\\secretshop.exe"
+    "exe": "thelab.exe"
   },
   {
     "names": [
@@ -54182,7 +54197,7 @@
       "The Legend of Heroes: Trails in the Sky",
       "Trails in the Sky FC"
     ],
-    "exe": "ed6_win_dx9.exe"
+    "exe": "ed6_win.exe"
   },
   {
     "names": [
@@ -54529,7 +54544,7 @@
     "names": [
       "The Outer Worlds"
     ],
-    "exe": "win64\\indianaepicgamestore-win64-shipping.exe"
+    "exe": "indianaepicgamestore-win64-shipping.exe"
   },
   {
     "names": [
@@ -54877,13 +54892,13 @@
     "names": [
       "The Secret of Monkey Island: Special Edition"
     ],
-    "exe": "misec.exe"
+    "exe": "mise.exe"
   },
   {
     "names": [
       "The Secret World"
     ],
-    "exe": "secretworldlegendsdx11.exe"
+    "exe": "secretworldlegends.exe"
   },
   {
     "names": [
@@ -54999,14 +55014,14 @@
       "The Sims 3",
       "The Sims(TM) 3"
     ],
-    "exe": "ts3w.exe"
+    "exe": "ts3.exe"
   },
   {
     "names": [
       "The Sims 4",
       "The Sims™ 4"
     ],
-    "exe": "ts4_x64.exe"
+    "exe": "ts4.exe"
   },
   {
     "names": [
@@ -55493,7 +55508,7 @@
     "names": [
       "The Witcher: Enhanced Edition"
     ],
-    "exe": "witcher.exe"
+    "exe": "the witcher enhanced edition\\benioku.exe"
   },
   {
     "names": [
@@ -55864,7 +55879,7 @@
     "names": [
       "Tibia"
     ],
-    "exe": "tibia\\bin\\client.exe"
+    "exe": "tibia.exe"
   },
   {
     "names": [
@@ -56163,7 +56178,7 @@
     "names": [
       "tModLoader"
     ],
-    "exe": "launchutils\\busybox64.exe"
+    "exe": "6.0.0\\dotnet.exe"
   },
   {
     "names": [
@@ -56297,14 +56312,14 @@
       "Tom Clancy's Ghost Recon: Breakpoint",
       "Ghost Recon Breakpoint"
     ],
-    "exe": "grb_upp.exe"
+    "exe": "ghost recon breakpoint\\grb.exe"
   },
   {
     "names": [
       "Tom Clancy's Ghost Recon: Future Soldier",
       "Tom Clancy's Ghost Recon: Future Solider"
     ],
-    "exe": "future soldier.exe"
+    "exe": "future soldier dx11.exe"
   },
   {
     "names": [
@@ -56806,19 +56821,19 @@
     "names": [
       "Touhou 13.5 Hopeless Mascarade"
     ],
-    "exe": "th135e.exe"
+    "exe": "th135.exe"
   },
   {
     "names": [
       "Touhou 14.5: Urban Legend in Limbo"
     ],
-    "exe": "th145e.exe"
+    "exe": "th145.exe"
   },
   {
     "names": [
       "Touhou 7.5: Immaterial and Missing Power"
     ],
-    "exe": "th075e.exe"
+    "exe": "th075.exe"
   },
   {
     "names": [
@@ -56844,7 +56859,7 @@
       "Touhou Chireiden: Subterranean Animism",
       "Touhou Chireiden ~ Subterranean Animism"
     ],
-    "exe": "th11e.exe"
+    "exe": "th11.exe"
   },
   {
     "names": [
@@ -56857,7 +56872,7 @@
       "Touhou Eiyashou: Imperishable Night",
       "Touhou Eiyashou ～ Imperishable Night."
     ],
-    "exe": "th08e.exe"
+    "exe": "th08.exe"
   },
   {
     "names": [
@@ -56870,7 +56885,7 @@
       "Touhou Fuujinroku: Mountain of Faith",
       "Touhou Fuujinroku ~ Mountain of Faith"
     ],
-    "exe": "th10e.exe"
+    "exe": "th10.exe"
   },
   {
     "names": [
@@ -56905,14 +56920,14 @@
       "Touhou Kaeizuka: Phantasmagoria of Flower View",
       "Touhou Kaeizuka ~ Phantasmagoria of Flower View"
     ],
-    "exe": "th09e.exe"
+    "exe": "th09.exe"
   },
   {
     "names": [
       "Touhou Kanjuden: Legacy of Lunatic Kingdom",
       "Touhou Kanjuden ~ Legacy of Lunatic Kingdom"
     ],
-    "exe": "th15e.exe"
+    "exe": "th15.exe"
   },
   {
     "names": [
@@ -56926,7 +56941,7 @@
       "Touhou Kishinjou: Double Dealing Character",
       "Touhou Kishinjou ~ Double Dealing Character"
     ],
-    "exe": "th14e.exe"
+    "exe": "th14.exe"
   },
   {
     "names": [
@@ -56966,14 +56981,14 @@
       "Touhou Seirensen: Undefined Fantastic Object",
       "Touhou Seirensen ~ Undefined Fantastic Object"
     ],
-    "exe": "th12e.exe"
+    "exe": "th12.exe"
   },
   {
     "names": [
       "Touhou Shinreibyou: Ten Desires",
       "Touhou Shinreibyou ~ Ten Desires"
     ],
-    "exe": "th13e.exe"
+    "exe": "th13.exe"
   },
   {
     "names": [
@@ -57598,7 +57613,7 @@
       "Tree of Savior",
       "Tree of Savior (English Ver.)"
     ],
-    "exe": "patch\\updater_downloader.exe"
+    "exe": "client_tos.exe"
   },
   {
     "names": [
@@ -57693,7 +57708,7 @@
   },
   {
     "names": [
-      "Tribe XR | DJ Academy"
+      "Tribe XR: DJ Academy"
     ],
     "exe": "win64\\tribexr-win64-shipping.exe"
   },
@@ -57780,7 +57795,7 @@
     "names": [
       "Trine 3: The Artifacts of Power"
     ],
-    "exe": "trine3_64bit.exe"
+    "exe": "trine3_32bit.exe"
   },
   {
     "names": [
@@ -57799,7 +57814,7 @@
       "Trine Enchanted Edition",
       "Trine"
     ],
-    "exe": "trine\\wmfdist11-windowsxp-x86-enu.exe"
+    "exe": "trine.exe"
   },
   {
     "names": [
@@ -57895,7 +57910,7 @@
     "names": [
       "Trove"
     ],
-    "exe": "trove\\glyphclientapp.exe"
+    "exe": "trove.exe"
   },
   {
     "names": [
@@ -58425,7 +58440,7 @@
       "Unbeatable: White Label",
       "UNBEATABLE [white label]"
     ],
-    "exe": "unbeatable\\unbeatable [white label].exe"
+    "exe": "unbeatable [white label]\\unbeatable [white label].exe"
   },
   {
     "names": [
@@ -58949,7 +58964,7 @@
     "names": [
       "Unturned"
     ],
-    "exe": "unturned\\unturned.exe"
+    "exe": "unturned.exe"
   },
   {
     "names": [
@@ -59086,7 +59101,8 @@
   },
   {
     "names": [
-      "VA-11 HALL-A"
+      "VA-11 HALL-A: Cyberpunk Bartender Action",
+      "VA-11 Hall-A"
     ],
     "exe": "va-11 hall a.exe"
   },
@@ -59458,7 +59474,7 @@
     "names": [
       "Victoria II"
     ],
-    "exe": "victoria2.exe"
+    "exe": "victoria 2\\v2game.exe"
   },
   {
     "names": [
@@ -60123,13 +60139,13 @@
       "Warcraft III: Reign of Chaos",
       "Warcraft 3"
     ],
-    "exe": "warcraft iii.exe"
+    "exe": "war3.exe"
   },
   {
     "names": [
       "Warface"
     ],
-    "exe": "warface\\bin32release\\game.exe"
+    "exe": "bin64release\\game.exe"
   },
   {
     "names": [
@@ -60208,7 +60224,7 @@
     "names": [
       "Warhammer 40,000: Dawn of War - Dark Crusade"
     ],
-    "exe": "dawn of war dark crusade\\graphicsconfig.exe"
+    "exe": "dawn of war dark crusade\\darkcrusade.exe"
   },
   {
     "names": [
@@ -60227,7 +60243,7 @@
       "Warhammer 40,000: Dawn of War - Soulstorm",
       "Warhammer 40K: Dawn of War Soulstorm"
     ],
-    "exe": "dawn of war soulstorm\\dow mod manager v2.1.5.exe"
+    "exe": "dawn of war soulstorm\\4gb_patch.exe"
   },
   {
     "names": [
@@ -60306,14 +60322,14 @@
       "Warhammer 40,000: Space Marine",
       "Warhammer 40,000: Space Marine - Anniversary Edition"
     ],
-    "exe": "warhammer 40,000 space marine\\bssndrpt.exe"
+    "exe": "spacemarine.exe"
   },
   {
     "names": [
       "Warhammer 40,000: Space Marine II",
       "Warhammer 40,000: Space Marine 2"
     ],
-    "exe": "warhammer 40,000 space marine 2 demo\\start_protected_game.exe"
+    "exe": "pc\\warhammer 40000 space marine 2 - retail.exe"
   },
   {
     "names": [
@@ -60374,7 +60390,7 @@
     "names": [
       "Warhammer: Vermintide 2"
     ],
-    "exe": "binaries_dx12\\vermintide2_dx12.exe"
+    "exe": "binaries\\vermintide2.exe"
   },
   {
     "names": [
@@ -60495,7 +60511,7 @@
     "names": [
       "Warzone 2100"
     ],
-    "exe": "wz2100.exe"
+    "exe": "warzone2100.exe"
   },
   {
     "names": [
@@ -61015,7 +61031,7 @@
     "names": [
       "Where Winds Meet"
     ],
-    "exe": "wwm.exe"
+    "exe": "where winds meet.exe"
   },
   {
     "names": [
@@ -61232,7 +61248,7 @@
     "names": [
       "Wildgate"
     ],
-    "exe": "win64\\nebulaclientegs-win64-shipping.exe"
+    "exe": "win64\\nebulaclient-win64-shipping.exe"
   },
   {
     "names": [
@@ -61496,7 +61512,7 @@
     "names": [
       "Wizard101"
     ],
-    "exe": "wizardgraphicalclient.exe"
+    "exe": "wizard101.exe"
   },
   {
     "names": [
@@ -61635,7 +61651,7 @@
     "names": [
       "Wonder Wickets"
     ],
-    "exe": "wonderwickets-release.exe"
+    "exe": "wonder wickets.exe"
   },
   {
     "names": [
@@ -61774,7 +61790,7 @@
       "World of Warcraft",
       "World of Warcraft™"
     ],
-    "exe": "_retail_\\wow.exe"
+    "exe": "_beta_\\wow-64.exe"
   },
   {
     "names": [
@@ -61794,7 +61810,7 @@
     "names": [
       "World of Warcraft: Forever"
     ],
-    "exe": "wowb.exe"
+    "exe": "_forever_\\wow.exe"
   },
   {
     "names": [
@@ -62568,7 +62584,7 @@
   },
   {
     "names": [
-      "You Suck at Parking® - Complete Edition"
+      "You Suck at Parking: Complete Edition"
     ],
     "exe": "you suck at parking\\ysap.exe"
   },
@@ -62613,7 +62629,7 @@
     "names": [
       "Yousei Daisensou: Touhou Sangetsusei"
     ],
-    "exe": "th128e.exe"
+    "exe": "th128.exe"
   },
   {
     "names": [
@@ -62629,12 +62645,6 @@
   },
   {
     "names": [
-      "Ys I"
-    ],
-    "exe": "ys i\\ys1plus.exe"
-  },
-  {
-    "names": [
       "Ys ORIGIN"
     ],
     "exe": "ys origin\\yso_win.exe"
@@ -62644,6 +62654,12 @@
       "Ys VIII: Lacrimosa of Dana"
     ],
     "exe": "ys viii lacrimosa of dana\\ys8.exe"
+  },
+  {
+    "names": [
+      "Ys: Ancient Ys Vanished Omen"
+    ],
+    "exe": "ys i\\ys1plus.exe"
   },
   {
     "names": [
@@ -63132,7 +63148,7 @@
   },
   {
     "names": [
-      "ZULA Latino America"
+      "Zula Global"
     ],
     "exe": "game\\performance_test.exe"
   },
@@ -63144,7 +63160,7 @@
   },
   {
     "names": [
-      "Zuma Deluxe"
+      "Zuma: Deluxe"
     ],
     "exe": "zuma deluxe\\popcapgame1.exe"
   },
@@ -63364,7 +63380,7 @@
       "マジカルバトルアリーナNEXT・幻想郷空閃姫",
       "Magical Battle Arena NEXT"
     ],
-    "exe": "mban_m.exe"
+    "exe": "mban_f.exe"
   },
   {
     "names": [
@@ -63437,12 +63453,6 @@
       "你的老婆"
     ],
     "exe": "yourwife\\yourwife.exe"
-  },
-  {
-    "names": [
-      "信長の野望･新生"
-    ],
-    "exe": "nobu16\\nobu16.exe"
   },
   {
     "names": [
@@ -63575,13 +63585,6 @@
       "魔法少女ノ魔女裁判 死遊体験版"
     ],
     "exe": "manosaba_demo\\manosaba.exe"
-  },
-  {
-    "names": [
-      "던전앤파이터",
-      "Dungeon & Fighter"
-    ],
-    "exe": "dnf.exe"
   },
   {
     "names": [
