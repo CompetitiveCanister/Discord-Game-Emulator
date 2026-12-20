@@ -43403,6 +43403,12 @@
   },
   {
     "names": [
+      "Rocket League Kickoff Beta"
+    ],
+    "exe": "rlbeta.exe"
+  },
+  {
+    "names": [
       "Rocket Rats"
     ],
     "exe": "rocket rats\\rocket rats.exe"
